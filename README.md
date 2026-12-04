@@ -17,6 +17,16 @@ I defined the actions I wanted to trigger and how the workout workflow should be
 
 To isolate whether the watch was receiving shortcuts at all, I used a minimal “Watch Test” shortcut that displayed an alert. That provided a way to check synchronization before investigating the full workflow.
 
+## Browser demo
+
+[Download `demo.html`](./demo.html) from GitHub and open it in a browser. No install or watch is required.
+
+1. Select **At the gym** and click **Trigger shortcut**. The simulated watch starts a strength workout.
+2. Switch to **Away from the gym** and trigger it again. The running session ends and saves; a location change does not start a second workout.
+3. Trigger it once more. The simulated watch starts an outdoor walk.
+
+This is an illustrative browser simulation of the intended workflow, prepared with AI assistance. It does not run Apple Shortcuts or record workouts. Checks cover starting both workout types, stopping the current workout after a location change and counting completed sessions.
+
 ## What to verify on a watch
 
 | Scenario | Expected result |
